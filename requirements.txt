@@ -1,0 +1,18 @@
+# Core Deep Learning & Scientific Computing
+torch>=2.0.0
+numpy>=1.24.0
+scipy>=1.10.0
+scikit-learn>=1.2.0
+pandas>=2.0.0
+
+# Backend & Web Server
+fastapi>=0.100.0
+uvicorn>=0.22.0
+python-multipart>=0.0.6
+
+# Visualization & Reporting
+matplotlib>=3.7.0
+
+# Note: The European Data Format (.edf) reader and writer in this project
+# is implemented in pure Python (preprocessing/edf_reader.py) with zero
+# external C dependencies, ensuring instant, robust execution on Windows.
